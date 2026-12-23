@@ -1,2 +1,41 @@
-# lox-rp1-cd-nozzle-multiphysics
-C-D nozzle project 
+# Multiphysics Analysis of a Converging-Diverging Rocket Nozzle
+
+**Independent Aerospace Engineering Project | Shiv Kadakia | 2026**
+
+**Software:** MATLAB · Onshape · ANSYS Mechanical · ANSYS Fluent
+
+## Project Overview
+
+This independent engineering project explores the aerodynamic, thermal, and structural behavior of a converging-diverging rocket nozzle through analytical modeling, computer-aided design, and numerical simulation.
+
+The project was undertaken to bridge the gap between theoretical aerospace engineering coursework and practical experience with engineering software.
+
+## Engineering Objectives
+
+- Apply fundamental aerospace engineering principles to a computational study.
+- Develop experience with parametric CAD and numerical modeling.
+- Explore fluid, thermal, and structural behavior.
+- Interpret simulation results and recognize their limitations.
+
+## Engineering Workflow
+
+1. Analytical Modeling — MATLAB
+2. CAD Development — Onshape
+3. Thermal and Structural Analysis — ANSYS Mechanical
+4. Computational Fluid Dynamics — ANSYS Fluent
+
+## Analytical Modeling
+
+## CAD Development
+
+## Thermal and Structural Analysis
+
+## Computational Fluid Dynamics
+
+## Results and Engineering Observations
+
+## Assumptions and Limitations
+
+## Lessons Learned
+
+## References
