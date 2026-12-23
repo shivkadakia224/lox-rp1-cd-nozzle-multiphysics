@@ -26,6 +26,26 @@ The project was undertaken to bridge the gap between theoretical aerospace engin
 
 ## Analytical Modeling
 
+The project began with the development of an analytical 
+model in MATLAB based on fundamental compressible-flow 
+and gas dynamics principles.
+
+The objective was to establish a theoretical baseline 
+for understanding flow behavior before transitioning 
+into computational simulation.
+
+This phase involved:
+
+- Applying compressible-flow relationships.
+- Implementing numerical root-finding methods.
+- Visualizing predicted flow properties.
+- Investigating the assumptions and limitations of 
+  idealized analytical modeling.
+
+The analytical model served as the theoretical 
+foundation for the subsequent CAD and simulation phases.
+
+
 ## CAD Development
 
 ## Thermal and Structural Analysis
