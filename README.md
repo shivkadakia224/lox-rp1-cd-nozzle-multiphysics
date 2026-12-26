@@ -45,7 +45,7 @@ This phase involved:
 The analytical model served as the theoretical 
 foundation for the subsequent CAD and simulation phases.
 
-![MATLAB analytical modeling results](images/matlab-results.png)
+![MATLAB analytical modeling results](images/matlabresults.jpg)
 
 *Figure 1 — Analytical modeling results generated in MATLAB.*
 
