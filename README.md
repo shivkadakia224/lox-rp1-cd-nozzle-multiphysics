@@ -45,9 +45,19 @@ This phase involved:
 The analytical model served as the theoretical 
 foundation for the subsequent CAD and simulation phases.
 
-![MATLAB analytical modeling results](images/matlabresults.jpg)
+### MATLAB Visualizations
 
-*Figure 1 — Analytical modeling results generated in MATLAB.*
+![MATLAB geometry visualization](images/nozzle%20shape%20matlab.jpg)
+
+*Figure 1 — Geometry visualization generated in MATLAB.*
+
+![MATLAB analytical plots](images/matlab%20graphs.jpg)
+
+*Figure 2 — Analytical flow property distributions.*
+
+![MATLAB results](images/matlabresults.jpg)
+
+*Figure 3 — Summary of analytical modeling results.*
 
 
 
